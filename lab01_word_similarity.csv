@@ -1,0 +1,5 @@
+Word 1,Word 2,Cosine Similarity
+good,great,0.7982692122459412
+good,bad,0.796489417552948
+movie,film,0.9310098886489868
+movie,banana,0.13679933547973633
